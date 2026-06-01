@@ -1,0 +1,8 @@
+lazrs
+laspy
+requests
+numpy
+scipy
+shapely
+geopandas
+rasterio

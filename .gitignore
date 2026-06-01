@@ -1,0 +1,14 @@
+# Foldery z ciężkimi danymi przestrzennymi (nie wysyłamy na GitHuba!)
+Dane/
+Gotowe/
+
+# Środowisko wirtualne Pythona
+.venv/
+venv/
+env/
+
+# Cache i pliki tymczasowe
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
