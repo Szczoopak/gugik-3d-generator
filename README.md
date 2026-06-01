@@ -23,6 +23,11 @@ Aby skrypt zadziałał poprawnie i wydajnie, miej na uwadze poniższe założeni
 Skrypt do poprawnego działania wymaga środowiska Python 3.8+ oraz bibliotek przestrzennych (testowany na Pythonie 3.13.3).
 
 1. Sklonuj repozytorium na swój dysk.
+
+```bash
+git clone https://github.com/Szczoopak/gugik-3d-generator.git
+```
+
 2. Zaleca się utworzenie wirtualnego środowiska (`.venv`).
 3. Zainstaluj wymagane pakiety uruchamiając komendę w terminalu:
 
